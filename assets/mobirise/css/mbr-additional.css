@@ -24528,6 +24528,29 @@ a {
 .cid-v2rCB9ClUW .row {
   flex-direction: row-reverse;
 }
+.cid-vDaDMwQMnN {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: #ffffff;
+}
+.cid-vDaDMwQMnN .row {
+  flex-direction: row-reverse;
+}
+.cid-vDaDMwQMnN .mbr-fallback-image.disabled {
+  display: none;
+}
+.cid-vDaDMwQMnN .mbr-fallback-image {
+  display: block;
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
+.cid-vDaDMwQMnN .mbr-side-description {
+  text-align: left;
+}
 .cid-v1qjHA2W3M {
   z-index: 1000;
   width: 100%;
